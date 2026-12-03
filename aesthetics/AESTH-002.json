@@ -1,0 +1,12 @@
+{
+  "审美包ID": "AESTH-002 黑月悲剧美学",
+  "version": "1.0",
+  "source_tradition": "东方水墨、史诗、玄苍",
+  "palette": ["玄黑", "青蓝", "勃艮第红", "鎏金"],
+  "lighting": "伦勃朗侧光、清冷天光",
+  "composition": "史诗广角、留白、正交三视图",
+  "prohibition": "外源畸形、冗余特效、过度西化符号",
+  "spirit": "苍茫、悲悯、庄严、生生不息",
+  "linked_meta": ["MT-003", "MT-001"],
+  "status": "待评审"
+}

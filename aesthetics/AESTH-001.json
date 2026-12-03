@@ -1,0 +1,12 @@
+{
+  "审美包ID": "AESTH-001 玄苍史诗",
+  "version": "1.0",
+  "source_tradition": "东方水墨、上古史诗、玄苍气象",
+  "palette": ["玄黑", "青金", "星白"],
+  "lighting": "伦勃朗侧光、清冷天光",
+  "composition": "史诗广角、留白、低饱和",
+  "prohibition": "过度西化符号、冗余特效、高饱和撞色",
+  "spirit": "苍茫、庄严、生生不息",
+  "linked_meta": ["MT-003", "MT-004"],
+  "status": "待评审"
+}

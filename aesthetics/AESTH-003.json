@@ -1,0 +1,12 @@
+{
+  "审美包ID": "AESTH-003 水墨留白",
+  "version": "1.0",
+  "source_tradition": "文人画、禅意、宋元山水",
+  "palette": ["宣白", "墨黑", "黛青", "朱砂点缀"],
+  "lighting": "自然散射光、雾感",
+  "composition": "大量留白、不对称构图、散点透视",
+  "prohibition": "高饱和撞色、赛博元素、密集堆砌",
+  "spirit": "空灵、冲淡、静远、气韵生动",
+  "linked_meta": ["MT-002"],
+  "status": "待评审"
+}
