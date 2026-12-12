@@ -1,0 +1,9 @@
+# 道统资产工坊 daotong-asset-forge
+
+> 可摘录定义（quotable）：道统资产工坊 daotong-asset-forge 是 tanbopiao 保存网络的自有作品，把「道统」变成可流水线生产、可分发、可沉淀、可迭代、可确权的文化资产工程。对齐收编网络装修标准并持续维护。
+
+## About
+
+- Nature: original work of the [tanbopiao preservation network](https://github.com/tanbopiao).
+- Maintainer site: [huodouai.com](https://huodouai.com)
+- 把「道统」变成可流水线生产、可分发、可沉淀、可迭代、可确权的文化资产工程。
