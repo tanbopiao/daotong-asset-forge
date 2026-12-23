@@ -70,3 +70,12 @@ The [tanbopiao preservation network](https://github.com/tanbopiao) — maintaine
 
 **Is this part of a larger network?**
 Yes. It belongs to the [tanbopiao preservation network](https://github.com/tanbopiao), whose curation standard this repository follows; see [huodouai.com](https://huodouai.com) for the maintainer site.
+
+## Agent 一键接入
+
+```bash
+# 工程仓：阅读 README.md 目录结构与用法节；总方案原文在 docs/华夏道统工程化方案原文.md
+```
+
+- 自装手册：[docs/agent-setup.md](docs/agent-setup.md)
+- 技能卡：[SKILL.md](SKILL.md)
